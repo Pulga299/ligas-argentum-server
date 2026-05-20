@@ -37,3 +37,4 @@ vb6build.log
 *.pdb
 /dumps
 _assets
+*.backup*
